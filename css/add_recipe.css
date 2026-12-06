@@ -1,0 +1,70 @@
+/* 1. Formun dis beyaz kutusu */
+#recipeForm {
+  background-color: #ffffff;
+  border: 1px solid #e6dfd5;
+  border-radius: 8px;
+  padding: 25px;
+  width: 650px;              /* Cok uzayip ekranin obur ucuna gitmesin */
+  margin-top: 15px;
+}
+
+/* 2. Her bir alan (Baslik + kutu ikilisi) arasina bosluk */
+#recipeForm div {
+  margin-bottom: 14px;
+}
+
+/* 3. "Recipe Title", "Category" gibi yazilar kutunun USTUNDE dursun */
+#recipeForm label {
+  display: block;            /* label normalde yan yana durur; block yapinca alt satira atar */
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+/* 4. Tum yazi kutulari, secim listesi ve buyuk metin alani */
+#recipeForm input,
+#recipeForm select,
+#recipeForm textarea {
+  width: 100%;               /* Formun icini tam genislikte doldursun */
+  padding: 8px 10px;
+  border: 1px solid #d5cbc0;
+  border-radius: 5px;
+  font-family: Arial, sans-serif; /* textarea varsayilan olarak farkli font kullanir, esitliyoruz */
+  font-size: 14px;
+}
+
+/* 5. "Save Recipe" butonu */
+#recipeForm button {
+  background-color: #c85a32;
+  color: #ffffff;
+  border: none;              /* Varsayilan gri buton kenarligini kaldir */
+  padding: 10px 18px;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#recipeForm button:hover {
+  background-color: #ad4925;
+}
+
+/* 6. JS'in gosterdigi hata (kirmizi) ve basari (yesil) kutulari */
+.error-msg,
+.success-msg {
+  width: 650px;
+  padding: 10px 14px;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+.error-msg {
+  background-color: #fdecea;
+  color: #b71c1c;
+  border: 1px solid #f5c6cb;
+}
+
+.success-msg {
+  background-color: #eaf7ee;
+  color: #1e6b3a;
+  border: 1px solid #a9dfbf;
+}

@@ -1,0 +1,87 @@
+main h1{
+    font-size: 30px;
+    margin-bottom: 6px;
+}
+
+#categoryButtons{
+    display: flex;
+    gap: 10px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid #e6dfd5;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 20px 0;
+    
+
+}
+
+.filtre-btn{
+    background-color: #f3ede4;
+    color: #333333;
+    border: 1px solid #dfd6c9;
+    padding: 7px 14px;
+    border-radius: 5px;
+    cursor: pointer;     /* fare üzerine gelince el işareti çıkarır*/
+    font-size: 14px;      
+
+}
+
+.filtre-btn:hover,.active_filtre{
+  background-color: #c85a32;
+  color: #ffffff;
+  border-color: #c85a32;
+}
+
+#recipeContainer{
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr); /* 3 esit sutun */
+    gap: 22px;
+}
+
+.recipe-card{
+    background-color: #ffffff;
+    border: 1px solid #e6dfd5;
+    border-radius: 8px;
+    overflow: hidden;
+
+
+
+}
+.recipe-card img{
+    width: 100%;
+    height: 190px;
+    object-fit: cover;    /* Fotografi ezmeden/yamultmadan kutuya sigdir */
+    display: block;   /* Resmin altindaki minik boslugu kaldirir */
+
+}
+
+.recipe-card > div{
+    padding:  15px ;
+}
+
+.recipe-card h2 {
+  margin: 8px 0;
+}
+
+.recipe-card p {
+  color: #555555;
+  margin-bottom: 10px;
+}
+
+.recipe-card a {
+  display: inline-block; /* Butona padding ve margin verebilmek icin */
+  margin-top: 12px;
+  background-color: #c85a32;
+  color: #ffffff;
+  padding: 8px 14px;
+  border-radius: 5px;
+}
+.category-tag {
+  background-color: #f6e7df; /* Acik kiremit arka plan */
+  color: #a84623;            /* Koyu kiremit yazi */
+  padding: 3px 8px;          /* Ic bosluk -> kutu gorunumu */
+  border-radius: 4px;        /* Hafif yuvarlak kose */
+  font-size: 13px;
+  font-weight: bold;
+}
+

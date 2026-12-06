@@ -1,0 +1,99 @@
+html {
+  overflow-y: scroll; /* Sag kaydirma cubugu alani tum sayfalarda sabit kalsin */
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #faf7f2;
+    color: #333333;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+
+main{
+    flex: 1;
+}
+
+a{
+    color: #c85a32;
+    text-decoration: none;
+
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+
+.container{
+    width: 1100px;
+    margin: 0 auto;
+}
+
+header{
+    background-color: white;
+    border-bottom: 1px solid #f3eab8 ;
+    padding: 16px 0;
+    margin-bottom: 28px;
+
+}
+
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+    color: #c85a32;
+
+}
+.logo:hover{
+    text-decoration: none;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 14px;
+}
+nav a{
+    color: #444444;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 5px;
+
+
+
+}
+
+.menu_box{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+}
+
+nav a:hover,.active{
+    background-color: #c85a32;
+    color: white;
+    text-decoration: none;
+
+}
+
+
+footer{
+    background-color: white;
+    border-top: 1px solid #e6dfd5;
+    padding: 18px 0;
+    margin-top: 40px;
+    text-align: center;
+    font-size: 14px;
+    color: #777777;
+
+}
+

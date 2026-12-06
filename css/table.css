@@ -1,0 +1,27 @@
+/* 1. Tablonun kendisi */
+table {
+  width: 100%;               /* container'in tam genisligine yayilsin */
+  border-collapse: collapse; /* Hucreler arasi cift cizgiyi temiz tek cizgi yapar */
+  background-color: #ffffff;
+  border: 1px solid #e6dfd5;
+  margin-top: 20px;
+}
+
+/* 2. Tablonun en ust baslik satiri */
+thead {
+  background-color: #f3ede4;
+}
+
+/* 3. Tum baslik (th) ve veri (td) hucreleri */
+th,
+td {
+  padding: 12px 15px;        /* Yazilar cizgilere yapismasin */
+  border-bottom: 1px solid #ece5dc; /* Satirlar arasi ince cizgi */
+  text-align: left;          /* Hepsi sola hizali dursun */
+  font-size: 14px;
+}
+
+/* 4. Fareyle bir satirin uzerine gelince hafif renk degissin */
+tbody tr:hover {
+  background-color: #fcf9f5;
+}
