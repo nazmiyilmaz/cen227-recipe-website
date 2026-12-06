@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Add Recipe</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/add_recipe.css">
+</head>
+<body>
+    <header>
+        <div class="container menu_box">
+            <a href="index.html" class="logo">Flavor Book</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Recipes</a></li>
+                    <li><a href="recipe_detail.html">Recipe Details</a></li>
+                    <li><a href="add_recipe.html" class="active">Add Recipe</a></li>
+                    <li><a href="recipe_table.html">Recipe Table</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <h1>Add New Recipe</h1>
+        <p>Fill in the form to add your delicious recipe!</p>
+
+        <div id="formMessage"></div>
+        
+
+        <form id="recipeForm" novalidate> 
+            <div> <!--tarif adı-->
+                <label for="recipeTitle">Recipe Title</label>
+                <input type="text" id="recipeTitle" placeholder="e.g. Tomato Soup">
+            </div>
+
+            <div><!--kategori açılır sekme-->
+                <label for="recipeCategory">Category</label>
+                <select id="recipeCategory" >
+                    <option value="">Select Category</option>
+                    <option value="Soup">Soup</option>
+                    <option value="Main Dish">Main Dish</option>
+                    <option value="Breakfast">Breakfast</option>
+                    <option value="Dessert">Dessert</option>
+                </select>
+            </div>
+
+            <div><!--süre-->
+                <label for="recipeTime">Prep Time (mins)</label>
+                <input type="text" id="recipeTime" placeholder="Exp: 30">
+
+            </div>
+
+             <!-- 4. Kalori -->
+            <div>
+               <label for="recipeCalories">Calories (kcal):</label>
+               <input type="number" id="recipeCalories" placeholder="e.g. 200">
+            </div>
+
+            <div>
+              <label for="recipeImage">Image URL (optional):</label>
+              <input type="text" id="recipeImage" placeholder="https://...">
+            </div>
+
+
+
+            <!-- 5. Malzemeler (Geniş Kutu) -->
+             <div>
+                <label for="recipeIngredients">Ingredients (one per line):</label>
+                <textarea id="recipeIngredients" rows="4" placeholder="1 cup flour&#10;2 eggs"></textarea>
+            </div>
+
+            <!-- 6. Yapılış Adımları (Geniş Kutu) -->
+            <div>
+                 <label for="recipeInstructions">Instructions:</label>
+                   <textarea id="recipeInstructions" rows="4" placeholder="Mix ingredients and cook."></textarea>
+            </div> 
+            <button type="submit">Save Recipe</button>
+                          
+        </form>
+
+
+    </main>
+    <footer>
+        <div>
+            <p>&copy; 2026 Flavor Book - Recipe Sharing Website</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/form.js"></script>
+    </body>
+
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Recipe Table</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/table.css">
+</head>
+
+<body>
+      <header>
+    <div class="container menu_box">
+      <a href="index.html" class="logo">Flavor Book</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Recipes</a></li>
+          <li><a href="recipe_detail.html">Recipe Details</a></li>
+          <li><a href="add_recipe.html">Add Recipe</a></li>
+          <li><a href="recipe_table.html" class="active">Recipe Table</a></li>
+        </ul>
+      </nav>
+    </div>
+     </header>
+
+     <main class="container">
+        <h1>Recipe Nutrition & Comparison Table</h1>
+        <p>View all recipes prep time and calories in one place.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Recipe name</th>
+                    <th>Category</th>
+                    <th>Prep Time</th>
+                    <th>Calories</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody" ></tbody>
+
+
+
+
+        </table>
+
+
+     </main>
+      <footer>
+    <div class="container">
+      <p>&copy; 2026 Flavor Book - Recipe Sharing Website</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/table.js"></script>
+
+
+
+
+    
+</body>
+</html>

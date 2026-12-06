@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Flavor Book</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+   <header>
+    <div class="container menu_box">
+        <a href="index.html" class="logo">Flavor Book</a>
+        <nav>
+            <ul class="up_nav">
+                <li><a href="index.html" class="active">Recipes</a></li>
+                <li><a href="recipe_detail.html">Recipe Details</a></li>
+                <li><a href="add_recipe.html">Add Recipe</a></li>
+                <li><a href="recipe_table.html">Recipe Table</a></li>
+
+            </ul>
+        </nav>
+    </div>
+   </header>
+
+
+   <main class="container">
+    <div>
+        <h1>Delicious Recipes</h1>
+        <p>Expolore our homemade recioes or add your own!</p>
+        
+    </div>
+    <section >
+        <div id="categoryButtons">
+            <button class="filtre-btn active_filtre">All</button>
+            <button class="filtre-btn">Soup</button>
+            <button class="filtre-btn">Main Dish</button>
+            <button class="filtre-btn">Breakfast</button>
+            <button class="filtre-btn">Dessert</button>
+        </div>
+
+    </section >
+    <section id="recipeContainer"></section>
+   </main>
+
+   <footer >
+    <div>
+        <p>
+            &copy; 2026 Flavor Book - Recipe Sharing Website
+        </p>
+    </div>
+   </footer>
+
+<script src="js/data.js"></script>
+<script src="js/list.js"></script>
+
+
+
+</body>
+</html>
